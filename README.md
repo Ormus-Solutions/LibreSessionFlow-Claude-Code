@@ -146,6 +146,7 @@ Everything works with no setup. To change where memory, handoff indexes, and ses
 - **[Beginner](learning-paths/beginner.md)** — your first handoff + pickup cycle
 - **[Intermediate](learning-paths/intermediate.md)** — multi-machine, multi-day sessions; absorb learning patterns
 - **[Advanced](learning-paths/advanced.md)** — team handoffs, async collaboration, multi-project session juggling
+- **[Next to Claude Code's own memory and resume](learning-paths/beginner.md#next-to-claude-codes-own-memory-and-resume)**: when to use `/handoff`, `/pickup` and `/absorb`, and when `claude --continue`, `claude --resume` and auto memory
 
 ---
 
