@@ -12,7 +12,7 @@ A user who cloned LibreSessionFlow-Claude-Code runs `./setup.sh` to register the
 
 ## How to get to it (user POV)
 
-- `git clone https://github.com/HermeticOrmus/LibreSessionFlow-Claude-Code.git`, then `cd LibreSessionFlow-Claude-Code` and `./setup.sh`.
+- `git clone https://github.com/Ormus-Solutions/LibreSessionFlow-Claude-Code.git`, then `cd LibreSessionFlow-Claude-Code` and `./setup.sh`.
 - `./setup.sh --list`, `./setup.sh --only handoff`, `./setup.sh --grok`, `./setup.sh --uninstall`.
 - `./setup.sh --help` prints the options.
 

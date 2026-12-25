@@ -6,15 +6,15 @@ PRs welcome for plugin depth, additional templates, multi-machine + team-handoff
 
 ### Take a Menu item
 
-[`pantry/MENU.md`](pantry/MENU.md) lists the next pieces of work, each with a Done-when anyone can check, and names one as up next. The research behind it lives in [`pantry/`](pantry/). Open items are also filed as issues with the [`menu` label](https://github.com/HermeticOrmus/LibreSessionFlow-Claude-Code/issues?q=is%3Aopen+label%3Amenu), and smaller ones show up under [good first issues](https://github.com/HermeticOrmus/LibreSessionFlow-Claude-Code/contribute). To claim one, comment on the issue that you are taking it, then open a pull request that says `Closes #N`.
+[`pantry/MENU.md`](pantry/MENU.md) lists the next pieces of work, each with a Done-when anyone can check, and names one as up next. The research behind it lives in [`pantry/`](pantry/). Open items are also filed as issues with the [`menu` label](https://github.com/Ormus-Solutions/LibreSessionFlow-Claude-Code/issues?q=is%3Aopen+label%3Amenu), and smaller ones show up under [good first issues](https://github.com/Ormus-Solutions/LibreSessionFlow-Claude-Code/contribute). To claim one, comment on the issue that you are taking it, then open a pull request that says `Closes #N`.
 
 ### Report or fix a routing miss
 
-Every skill, command and agent has a `description` that tells Claude when to use it. When you asked in plain words ("write a handoff", "what was I doing?", "copy that command") and Claude picked the wrong plugin, or none, open a [routing miss](https://github.com/HermeticOrmus/LibreSessionFlow-Claude-Code/issues/new?template=routing-miss.yml) with the prompt you used. The fix is usually a sharper `description` in `plugins/<name>/skills/<skill-name>/SKILL.md`, which makes it a good first pull request.
+Every skill, command and agent has a `description` that tells Claude when to use it. When you asked in plain words ("write a handoff", "what was I doing?", "copy that command") and Claude picked the wrong plugin, or none, open a [routing miss](https://github.com/Ormus-Solutions/LibreSessionFlow-Claude-Code/issues/new?template=routing-miss.yml) with the prompt you used. The fix is usually a sharper `description` in `plugins/<name>/skills/<skill-name>/SKILL.md`, which makes it a good first pull request.
 
 ### Propose or build a plugin
 
-Open a [plugin proposal](https://github.com/HermeticOrmus/LibreSessionFlow-Claude-Code/issues/new?template=plugin-proposal.yml) first, so the job it does and its Done-when are agreed before you build. A plugin here has this layout (details in [Plugin authoring](#plugin-authoring) below):
+Open a [plugin proposal](https://github.com/Ormus-Solutions/LibreSessionFlow-Claude-Code/issues/new?template=plugin-proposal.yml) first, so the job it does and its Done-when are agreed before you build. A plugin here has this layout (details in [Plugin authoring](#plugin-authoring) below):
 
 ```text
 plugins/<name>/.claude-plugin/plugin.json   name, version, description, author, homepage, repository, license, keywords
@@ -32,7 +32,7 @@ The docs are English only. Translations of `QUICK_START.md` and the `learning-pa
 
 ### Share what you built
 
-Wrote a handoff template for a scenario the pack does not cover, or wired `/close` to your own notifier? Post it in [Discussions](https://github.com/HermeticOrmus/LibreSessionFlow-Claude-Code/discussions) under Show and tell, or send it as a [feedback issue](https://github.com/HermeticOrmus/LibreSessionFlow-Claude-Code/issues/new?template=feedback.yml).
+Wrote a handoff template for a scenario the pack does not cover, or wired `/close` to your own notifier? Post it in [Discussions](https://github.com/Ormus-Solutions/LibreSessionFlow-Claude-Code/discussions) under Show and tell, or send it as a [feedback issue](https://github.com/Ormus-Solutions/LibreSessionFlow-Claude-Code/issues/new?template=feedback.yml).
 
 ### Test your change locally
 

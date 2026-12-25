@@ -11,8 +11,8 @@ A user adds LibreSessionFlow-Claude-Code as a plugin marketplace in Claude Code 
 
 ## How to get to it (user POV)
 
-- Inside Claude Code: `/plugin marketplace add HermeticOrmus/LibreSessionFlow-Claude-Code`, then `/plugin install handoff@libre-sessionflow`.
-- From a terminal: `claude plugin marketplace add HermeticOrmus/LibreSessionFlow-Claude-Code`, then `claude plugin install handoff@libre-sessionflow`.
+- Inside Claude Code: `/plugin marketplace add Ormus-Solutions/LibreSessionFlow-Claude-Code`, then `/plugin install handoff@libre-sessionflow`.
+- From a terminal: `claude plugin marketplace add Ormus-Solutions/LibreSessionFlow-Claude-Code`, then `claude plugin install handoff@libre-sessionflow`.
 - `/plugin` inside Claude Code opens the plugin manager to browse the rest of the pack.
 
 ## Driving it with control-libre-sessionflow
@@ -29,5 +29,5 @@ Preconditions:
 ## Gotchas
 
 - The marketplace name is `libre-sessionflow` (from `.claude-plugin/marketplace.json`), not the repo name. `<plugin>@LibreSessionFlow-Claude-Code` fails in Claude Code.
-- Installing from `HermeticOrmus/LibreSessionFlow-Claude-Code` installs what is on GitHub's default branch. To prove a change, install from the tree under test, which is what the helper does.
+- Installing from `Ormus-Solutions/LibreSessionFlow-Claude-Code` installs what is on GitHub's default branch. To prove a change, install from the tree under test, which is what the helper does.
 - Claude Code loads new plugins at the next session start. The proof is the list and details read back, not a live session.

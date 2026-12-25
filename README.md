@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/HermeticOrmus/LibreSessionFlow-Claude-Code/stargazers"><img src="https://img.shields.io/github/stars/HermeticOrmus/LibreSessionFlow-Claude-Code?style=flat-square&color=aa8142" alt="Stars" /></a>
-  <a href="https://github.com/HermeticOrmus/LibreSessionFlow-Claude-Code/blob/main/LICENSE"><img src="https://img.shields.io/github/license/HermeticOrmus/LibreSessionFlow-Claude-Code?style=flat-square&color=aa8142" alt="License" /></a>
+  <a href="https://github.com/Ormus-Solutions/LibreSessionFlow-Claude-Code/stargazers"><img src="https://img.shields.io/github/stars/Ormus-Solutions/LibreSessionFlow-Claude-Code?style=flat-square&color=aa8142" alt="Stars" /></a>
+  <a href="https://github.com/Ormus-Solutions/LibreSessionFlow-Claude-Code/blob/main/LICENSE"><img src="https://img.shields.io/github/license/Ormus-Solutions/LibreSessionFlow-Claude-Code?style=flat-square&color=aa8142" alt="License" /></a>
   <img src="https://img.shields.io/badge/Session_Lifecycle-aa8142?style=flat-square" alt="Session Lifecycle" />
   <img src="https://img.shields.io/badge/Claude_Code-aa8142?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" />
 </p>
@@ -81,7 +81,7 @@ Five-stage cycle, instrumented:
 ### Install from Claude Code
 
 ```
-/plugin marketplace add HermeticOrmus/LibreSessionFlow-Claude-Code
+/plugin marketplace add Ormus-Solutions/LibreSessionFlow-Claude-Code
 /plugin install handoff@libre-sessionflow
 /plugin install pickup@libre-sessionflow
 ```
@@ -89,7 +89,7 @@ Five-stage cycle, instrumented:
 Install any of the ten the same way (`absorb`, `close`, `explore`, `grab`, `handoff`, `maintain`, `meet`, `pickup`, `share-prompt`, `todo`). From a terminal, the equivalent is:
 
 ```bash
-claude plugin marketplace add HermeticOrmus/LibreSessionFlow-Claude-Code
+claude plugin marketplace add Ormus-Solutions/LibreSessionFlow-Claude-Code
 claude plugin install handoff@libre-sessionflow
 ```
 
@@ -100,7 +100,7 @@ Or clone the repo and let `setup.sh` register the marketplace and install every 
 Grok Build reads the same plugin folders. Add the marketplace, then install any of the ten by name:
 
 ```bash
-grok plugin marketplace add HermeticOrmus/LibreSessionFlow-Claude-Code
+grok plugin marketplace add Ormus-Solutions/LibreSessionFlow-Claude-Code
 grok plugin install handoff@LibreSessionFlow-Claude-Code --trust
 grok plugin install pickup@LibreSessionFlow-Claude-Code --trust
 ```
@@ -108,7 +108,7 @@ grok plugin install pickup@LibreSessionFlow-Claude-Code --trust
 Grok asks you to trust a plugin before it installs it; `--trust` is that answer. To install one plugin straight from its folder, without the marketplace:
 
 ```bash
-grok plugin install HermeticOrmus/LibreSessionFlow-Claude-Code#plugins/handoff --trust
+grok plugin install Ormus-Solutions/LibreSessionFlow-Claude-Code#plugins/handoff --trust
 ```
 
 From a clone, `./setup.sh --grok` installs all ten into Grok Build, with the same `--only`, `--list`, and `--uninstall` options. Two limits are known and tracked in [LEDGER.md](LEDGER.md): nine of the ten commands read their skill through `${CLAUDE_PLUGIN_ROOT}`, which Grok Build documents for hooks only, so those commands have not been verified in a live Grok session yet; and `grab` and `maintain` read Claude Code's own transcripts and settings, so under Grok Build they see Claude Code's sessions, not Grok's.
@@ -116,7 +116,7 @@ From a clone, `./setup.sh --grok` installs all ten into Grok Build, with the sam
 ### From a clone
 
 ```bash
-git clone https://github.com/HermeticOrmus/LibreSessionFlow-Claude-Code.git ~/projects/LibreSessionFlow-Claude-Code
+git clone https://github.com/Ormus-Solutions/LibreSessionFlow-Claude-Code.git ~/projects/LibreSessionFlow-Claude-Code
 cd ~/projects/LibreSessionFlow-Claude-Code
 ./setup.sh
 ```
@@ -181,15 +181,15 @@ The discipline as a single CLAUDE.md drop-in: [`session-handoff-skills`](https:/
 
 ## Feedback
 
-Starred this? Tell us what worked and what is missing: [open a feedback issue](https://github.com/HermeticOrmus/LibreSessionFlow-Claude-Code/issues/new?template=feedback.yml). Every piece of feedback gets an answer, and changes that come from it are credited in the release notes.
+Starred this? Tell us what worked and what is missing: [open a feedback issue](https://github.com/Ormus-Solutions/LibreSessionFlow-Claude-Code/issues/new?template=feedback.yml). Every piece of feedback gets an answer, and changes that come from it are credited in the release notes.
 
 ## Contribute
 
 - Cracks we found and sealed: [LEDGER.md](LEDGER.md). The open rows are work anyone can pick up.
 - Pick up the next piece of work from the [Menu](pantry/MENU.md): each item has a Done-when anyone can check, and the research behind it is in [`pantry/`](pantry/).
-- New here? Start with the [good first issues](https://github.com/HermeticOrmus/LibreSessionFlow-Claude-Code/contribute).
-- Claude picked the wrong plugin? File a [routing miss](https://github.com/HermeticOrmus/LibreSessionFlow-Claude-Code/issues/new?template=routing-miss.yml). Want a new plugin? Open a [plugin proposal](https://github.com/HermeticOrmus/LibreSessionFlow-Claude-Code/issues/new?template=plugin-proposal.yml). Anything else goes in a [feedback issue](https://github.com/HermeticOrmus/LibreSessionFlow-Claude-Code/issues/new?template=feedback.yml).
-- Show what you built in [Discussions](https://github.com/HermeticOrmus/LibreSessionFlow-Claude-Code/discussions). The full guide is in [CONTRIBUTING.md](CONTRIBUTING.md#ways-to-contribute).
+- New here? Start with the [good first issues](https://github.com/Ormus-Solutions/LibreSessionFlow-Claude-Code/contribute).
+- Claude picked the wrong plugin? File a [routing miss](https://github.com/Ormus-Solutions/LibreSessionFlow-Claude-Code/issues/new?template=routing-miss.yml). Want a new plugin? Open a [plugin proposal](https://github.com/Ormus-Solutions/LibreSessionFlow-Claude-Code/issues/new?template=plugin-proposal.yml). Anything else goes in a [feedback issue](https://github.com/Ormus-Solutions/LibreSessionFlow-Claude-Code/issues/new?template=feedback.yml).
+- Show what you built in [Discussions](https://github.com/Ormus-Solutions/LibreSessionFlow-Claude-Code/discussions). The full guide is in [CONTRIBUTING.md](CONTRIBUTING.md#ways-to-contribute).
 
 ## Contributing
 

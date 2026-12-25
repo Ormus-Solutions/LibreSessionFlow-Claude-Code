@@ -7,7 +7,7 @@ Twenty minutes to your first handoff + pickup cycle.
 Inside Claude Code:
 
 ```
-/plugin marketplace add HermeticOrmus/LibreSessionFlow-Claude-Code
+/plugin marketplace add Ormus-Solutions/LibreSessionFlow-Claude-Code
 /plugin install handoff@libre-sessionflow
 /plugin install pickup@libre-sessionflow
 ```
@@ -15,7 +15,7 @@ Inside Claude Code:
 Or from a clone, which installs all ten plugins through the Claude Code CLI:
 
 ```bash
-git clone https://github.com/HermeticOrmus/LibreSessionFlow-Claude-Code.git ~/projects/LibreSessionFlow-Claude-Code
+git clone https://github.com/Ormus-Solutions/LibreSessionFlow-Claude-Code.git ~/projects/LibreSessionFlow-Claude-Code
 cd ~/projects/LibreSessionFlow-Claude-Code
 ./setup.sh
 ```
@@ -25,12 +25,12 @@ Restart Claude Code so it picks up the plugins. `claude plugin list` shows them 
 ### Install in Grok Build
 
 ```bash
-grok plugin marketplace add HermeticOrmus/LibreSessionFlow-Claude-Code
+grok plugin marketplace add Ormus-Solutions/LibreSessionFlow-Claude-Code
 grok plugin install handoff@LibreSessionFlow-Claude-Code --trust
 grok plugin install pickup@LibreSessionFlow-Claude-Code --trust
 ```
 
-Or one plugin straight from its folder: `grok plugin install HermeticOrmus/LibreSessionFlow-Claude-Code#plugins/handoff --trust`. From a clone, `./setup.sh --grok` installs all ten into Grok Build. `grok plugin list` shows them. Two limits are known and tracked in [LEDGER.md](LEDGER.md): nine of the ten commands read their skill through `${CLAUDE_PLUGIN_ROOT}`, which Grok Build documents for hooks only, so those commands have not been verified in a live Grok session yet; and `grab` and `maintain` read Claude Code's own transcripts and settings, so under Grok Build they see Claude Code's sessions, not Grok's.
+Or one plugin straight from its folder: `grok plugin install Ormus-Solutions/LibreSessionFlow-Claude-Code#plugins/handoff --trust`. From a clone, `./setup.sh --grok` installs all ten into Grok Build. `grok plugin list` shows them. Two limits are known and tracked in [LEDGER.md](LEDGER.md): nine of the ten commands read their skill through `${CLAUDE_PLUGIN_ROOT}`, which Grok Build documents for hooks only, so those commands have not been verified in a live Grok session yet; and `grab` and `maintain` read Claude Code's own transcripts and settings, so under Grok Build they see Claude Code's sessions, not Grok's.
 
 ## 2. Do real work for ~30 minutes
 

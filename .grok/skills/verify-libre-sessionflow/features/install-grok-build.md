@@ -11,7 +11,7 @@ A user installs LibreSessionFlow-Claude-Code plugins with the Grok Build CLI, wh
 
 ## How to get to it (user POV)
 
-- From a terminal: `grok plugin marketplace add HermeticOrmus/LibreSessionFlow-Claude-Code`, then `grok plugin install handoff@LibreSessionFlow-Claude-Code --trust`.
+- From a terminal: `grok plugin marketplace add Ormus-Solutions/LibreSessionFlow-Claude-Code`, then `grok plugin install handoff@LibreSessionFlow-Claude-Code --trust`.
 - From a clone: `grok plugin marketplace add <checkout>`, then `grok plugin install handoff@<checkout folder name> --trust`.
 
 ## Driving it with control-libre-sessionflow
