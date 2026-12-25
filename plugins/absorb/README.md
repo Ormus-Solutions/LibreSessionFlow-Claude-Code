@@ -4,6 +4,13 @@
 
 HANDOFF.md captures state for the next session of THIS task. Absorb promotes learning to durable cross-session knowledge — things that should outlive this specific task.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreSessionFlow-Claude-Code
+/plugin install absorb@libre-sessionflow
+```
+
 ## Contents
 
 - **Command**: `/absorb [@project:<name>] [@dry]`

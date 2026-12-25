@@ -2,6 +2,13 @@
 
 > Pull the latest shell command, URL, or AI-generated text into the system clipboard. Skip the copy-from-terminal step.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreSessionFlow-Claude-Code
+/plugin install grab@libre-sessionflow
+```
+
 ## Usage
 
 ```

@@ -2,6 +2,13 @@
 
 > Send a prompt to a coworker in real-time, wrapped for paste-and-go into their own Claude Code session.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreSessionFlow-Claude-Code
+/plugin install share-prompt@libre-sessionflow
+```
+
 ## Use case
 
 Live handoffs that aren't worth promoting to a SKILL.md or a wiki entry. Just a one-off prompt that solves the specific thing the coworker is stuck on.

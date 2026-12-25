@@ -2,6 +2,13 @@
 
 > Environment hygiene for the Claude Code setup. Periodic MCP health checks, sync-conflict detection, tool-usage analysis.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreSessionFlow-Claude-Code
+/plugin install maintain@libre-sessionflow
+```
+
 ## What this covers
 
 - MCP server health (auth state, tool whitelist, reachability)

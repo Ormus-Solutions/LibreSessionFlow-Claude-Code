@@ -2,6 +2,13 @@
 
 > Capture session state at the end. Make tomorrow's session start where today's ended.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreSessionFlow-Claude-Code
+/plugin install handoff@libre-sessionflow
+```
+
 ## Contents
 
 - **Agent**: `handoff-engineer` — writes HANDOFF.md with the right level of detail for future-you

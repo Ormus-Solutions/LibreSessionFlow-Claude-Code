@@ -2,6 +2,13 @@
 
 > Token-optimized AST-based code search. Map a codebase structure without burning context on full-file reads.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreSessionFlow-Claude-Code
+/plugin install explore@libre-sessionflow
+```
+
 ## What this does
 
 When you need to understand a codebase you don't know, the naive approach (read every file) burns context quickly. Structural parsing gives understanding at a fraction of the token cost: functions, classes, methods, and types with their line ranges, without the bodies.

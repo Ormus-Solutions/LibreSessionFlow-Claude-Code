@@ -2,6 +2,13 @@
 
 > End-of-session ritual. The full wrap-up: write handoff, update memory, notify next-self, exit cleanly.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreSessionFlow-Claude-Code
+/plugin install close@libre-sessionflow
+```
+
 ## Contents
 
 - **Command**: `/close`
