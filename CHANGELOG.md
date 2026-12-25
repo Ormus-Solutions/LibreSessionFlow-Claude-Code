@@ -1,5 +1,20 @@
 # Changelog
 
+## [Unreleased]
+
+### Added
+
+- An Install section in each of the ten plugin READMEs (`plugins/<name>/README.md`) with the two slash commands of the root README: add the marketplace, then install that plugin from `libre-sessionflow`. `claude plugin validate` no longer prints its missing install line advice. (#12)
+- Tests for the three helper scripts (`outline.py`, `grab.py`, `usage.py`) in `tests/`, on fixtures with invented data. They use `unittest` from the standard library, run each script with `HOME` and `CLAUDE_CONFIG_DIR` in a temporary folder, and `scripts/check.sh` runs them as its last step. (#13)
+
+### Changed
+
+- Links name the repo under `Ormus-Solutions`: the install lines, the badge and issue links, the clone URL, the feedback URL that `setup.sh` prints, and `homepage` and `repository` of the ten `plugin.json` files. The old links worked only through GitHub's redirect. (#11)
+
+### Fixed
+
+- Three claims the repo did not back. `CONTRIBUTING.md`, the header of `scripts/check.sh` and the verify skill no longer name a hosted CI workflow: `bash scripts/check.sh` is the one check, run locally. The README Compatibility line says Cursor is untested. The `explore` figure of 4-8× is marked as an estimate in `README.md` and `plugins/explore/README.md`. (#14)
+
 ## [1.1.0] - 2026-09-30
 
 ### Added
