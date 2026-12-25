@@ -6,6 +6,7 @@
 
 - An Install section in each of the ten plugin READMEs (`plugins/<name>/README.md`) with the two slash commands of the root README: add the marketplace, then install that plugin from `libre-sessionflow`. `claude plugin validate` no longer prints its missing install line advice. (#12)
 - Tests for the three helper scripts (`outline.py`, `grab.py`, `usage.py`) in `tests/`, on fixtures with invented data. They use `unittest` from the standard library, run each script with `HOME` and `CLAUDE_CONFIG_DIR` in a temporary folder, and `scripts/check.sh` runs them as its last step. (#13)
+- A section "Next to Claude Code's own memory and resume" in `learning-paths/beginner.md`, linked from the README under Learning paths. It compares `/handoff` plus `/pickup` with `claude --continue` and `claude --resume`, and `/absorb` with auto memory, and says when to use which. (#15)
 
 ### Changed
 
