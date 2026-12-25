@@ -13,7 +13,7 @@
 
 When you need to understand a codebase you don't know, the naive approach (read every file) burns context quickly. Structural parsing gives understanding at a fraction of the token cost: functions, classes, methods, and types with their line ranges, without the bodies.
 
-4-8× cheaper than `grep + read` for "find me X" lookups.
+An estimated 4-8× cheaper than `grep + read` for "find me X" lookups (not measured yet; K-10 in [LEDGER.md](../../LEDGER.md)).
 
 ## Contents
 

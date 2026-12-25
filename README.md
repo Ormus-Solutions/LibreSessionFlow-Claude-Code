@@ -59,7 +59,7 @@ Five-stage cycle, instrumented:
 
 | Plugin | Command | What it does |
 |---|---|---|
-| **explore** | `/explore` | Token-optimized AST-based code search. Map a codebase structure without burning context on full-file reads. 4-8× cheaper than naive grep+read. |
+| **explore** | `/explore` | Token-optimized AST-based code search. Map a codebase structure without burning context on full-file reads. An estimated 4-8× cheaper than naive grep+read (not measured yet; K-10 in [LEDGER.md](LEDGER.md)). |
 | **grab** | `/grab` | Pull the latest shell command, URL, or AI-generated text into the system clipboard. Cuts the copy-from-terminal-to-elsewhere step. |
 | **todo** | `/todo` | Quick-capture a TODO into the current project's TODO.md without breaking the active flow. |
 | **share-prompt** | `/share-prompt` | Send a prompt to a coworker in real-time, wrapped for paste-and-go into their own Claude Code session. |
@@ -174,7 +174,7 @@ The discipline as a single CLAUDE.md drop-in: [`session-handoff-skills`](https:/
 ## Compatibility
 
 - **Claude Code**: 2.1 or later (plugin marketplaces; tested on 2.1.285)
-- **Cursor**: skill subset works via `.cursor/rules/`
+- **Cursor**: untested; the repo ships no `.cursor/rules/` yet (K-09 in [LEDGER.md](LEDGER.md))
 - **OS**: Linux + macOS (Windows via WSL2 should work but untested)
 
 ---
