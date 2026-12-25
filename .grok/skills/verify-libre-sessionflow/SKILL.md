@@ -71,4 +71,4 @@ Removes `scratch/` (the clean configs and any PR clone) from every run, and noth
 ## Helpers
 
 - `bin/control-libre-sessionflow`: the commands above. `--help` prints them.
-- `scripts/check.sh` (repo root): the one check command CI runs on every pull request and on push to `main`.
+- `scripts/check.sh` (repo root): the one check command. No hosted CI runs it: a contributor runs it locally before opening a pull request, and a maintainer runs it on the PR head before a merge.
