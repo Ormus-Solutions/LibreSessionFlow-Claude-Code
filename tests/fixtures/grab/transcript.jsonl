@@ -1,0 +1,13 @@
+{"type": "user", "message": {"role": "user", "content": "run the build"}, "timestamp": "2026-01-01T00:00:00Z"}
+{"type": "assistant", "message": {"role": "assistant", "content": [{"type": "text", "text": "Running it now."}, {"type": "tool_use", "id": "tool-1", "name": "Bash", "input": {"command": "make build"}}]}, "timestamp": "2026-01-01T00:00:01Z"}
+{"type": "user", "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "tool-1", "content": "ok"}]}, "timestamp": "2026-01-01T00:00:02Z"}
+{"type": "assistant", "message": {"role": "assistant", "content": [{"type": "text", "text": "Build passed. See https://example.com/docs/build."}]}, "timestamp": "2026-01-01T00:00:03Z"}
+{"type": "user", "message": {"role": "user", "content": "now test and draft a note"}, "timestamp": "2026-01-01T00:00:04Z"}
+this line is not JSON
+{"type": "assistant", "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "tool-1", "name": "Read", "input": {"file_path": "notes.txt"}}]}, "timestamp": "2026-01-01T00:00:05Z"}
+{"type": "user", "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "tool-1", "content": "ok"}]}, "timestamp": "2026-01-01T00:00:06Z"}
+{"type": "assistant", "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "tool-1", "name": "Bash", "input": {"command": "make test"}}]}, "timestamp": "2026-01-01T00:00:07Z"}
+{"type": "user", "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "tool-1", "content": "ok"}]}, "timestamp": "2026-01-01T00:00:08Z"}
+{"type": "assistant", "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "tool-1", "name": "Bash", "input": {"command": "python3 bin/grab.py --dry-run"}}]}, "timestamp": "2026-01-01T00:00:09Z"}
+{"type": "user", "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "tool-1", "content": "ok"}]}, "timestamp": "2026-01-01T00:00:00Z"}
+{"type": "assistant", "message": {"role": "assistant", "content": [{"type": "text", "text": "Here is the draft:\n\n---\nHello team,\nthe tests pass.\n---\n\nReport: https://example.org/report?id=42, template: https://example.org/{id}"}]}, "timestamp": "2026-01-01T00:00:01Z"}
