@@ -2,6 +2,13 @@
 
 > Quick-capture a TODO into the current project's TODO.md without breaking the active flow.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreSessionFlow-Claude-Code
+/plugin install todo@libre-sessionflow
+```
+
 ## Usage
 
 ```

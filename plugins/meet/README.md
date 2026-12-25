@@ -2,6 +2,13 @@
 
 > Ingest a new collaborator, client, or unknown name into Claude's persistent context.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreSessionFlow-Claude-Code
+/plugin install meet@libre-sessionflow
+```
+
 ## What it does
 
 - Web research on the person/company

@@ -4,6 +4,13 @@
 
 The reader-half of the handoff contract. Companion to [handoff](../handoff/).
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreSessionFlow-Claude-Code
+/plugin install pickup@libre-sessionflow
+```
+
 ## What's in here
 
 - Command: `/pickup [path | project | chat] [all]`
