@@ -1,0 +1,5 @@
+{"type": "user", "message": {"role": "user", "content": "<command-name>/handoff</command-name>"}}
+{"type": "assistant", "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "tool-1", "name": "Skill", "input": {"skill": "pickup"}}, {"type": "tool_use", "id": "tool-1", "name": "Task", "input": {"subagent_type": "reviewer", "prompt": "check the diff"}}]}}
+{"type": "user", "message": {"role": "user", "content": "<command-name>/clear</command-name>"}}
+{"type": "assistant", "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "tool-1", "name": "mcp__notes__search", "input": {"query": "plan"}}, {"type": "tool_use", "id": "tool-1", "name": "mcp__notes__add", "input": {"text": "done"}}]}}
+this line is not JSON

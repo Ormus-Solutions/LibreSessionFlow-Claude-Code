@@ -57,4 +57,7 @@ else
 fi
 grok plugin list
 
+step "Helper scripts: the tests pass"
+python3 -m unittest discover -s tests
+
 printf '\ncheck.sh: every check passed\n'

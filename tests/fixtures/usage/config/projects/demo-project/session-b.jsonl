@@ -1,0 +1,2 @@
+{"type": "user", "message": {"role": "user", "content": [{"type": "text", "text": "<command-name>/handoff</command-name>"}]}}
+{"type": "assistant", "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "tool-1", "name": "Skill", "input": {"skill": "/pickup"}}, {"type": "tool_use", "id": "tool-1", "name": "Agent", "input": {"subagent_type": "reviewer", "prompt": "check again"}}, {"type": "tool_use", "id": "tool-1", "name": "mcp__calendar__list", "input": {}}]}}
